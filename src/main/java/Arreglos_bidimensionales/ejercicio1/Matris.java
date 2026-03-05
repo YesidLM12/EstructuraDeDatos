@@ -7,11 +7,4 @@ public class Matris {
 
     private int sumaPrincipal = 0;
     private int sumaSecundaria = 0;
-
-    public void llenarMatriz(int[][] m) {
-        for (int i = 0; i < m.length; i++) {
-
-        }
-        System.out.println("Se han registrado los números!\n");
-    }
 }
