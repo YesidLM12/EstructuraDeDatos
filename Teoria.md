@@ -109,9 +109,6 @@ for (int i = 0; i < 5; i++) {
 };
 ````
 
-### Estructuras Dinámicas:
-> Su tamaño es variable
-
 # Métodos de ordenación
 
 Son algoritmos diseñados para ordenar elementos de un arreglo(vector)
@@ -231,3 +228,50 @@ for (int i = 0; i < m; i++) {
     };
 };
 ````
+
+# Estructuras Dinámicas:
+> Su tamaño es variable
+
+- Se crean y/o modifican en ejecución
+
+## Tipos:
+
+### Lineales: 
+- Lista enlazada
+- pilas y colas
+
+### No lineales: 
+- Arboles
+- Grafos
+
+## Listas enlazadas:
+
+Conjunto de elementos almacenados en un nodo}
+
+> **Nodo:** Espacio en memoria donde se almacena el dato.
+> 
+> Se necesita un nodo vacía conocido como "cabeza" que nos sirve de guía. Y para el final de la lista enlazada, debe haber un null
+> 
+> **Está compuesto por 2 partes:**
+> 1. info -> Donde se almacena el dato
+> 2. apuntador -> Dirección de memoria
+
+
+### Ejemplo gráfico: 
+
+[] => [] => [] 
+
+### Tipo de listas:
+
+1. Simples
+2. Dobles
+3. Circulares
+
+## Listas simples:
+
+El almacenamiento se hace en una sola dirección o sentido.
+
+### Estructura:
+[info][sig] => apunta al siguiente nodo
+
+## Métodos:
